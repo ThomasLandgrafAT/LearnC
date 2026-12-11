@@ -148,6 +148,11 @@
       font-weight: 600;
     }
 
+    .detail-label {
+      color: var(--accent);
+      font-weight: 750;
+    }
+
     .contact-list,
     .plain-list {
       display: grid;
@@ -282,6 +287,10 @@
         break-inside: avoid;
       }
 
+      .entry::before {
+        left: .1rem;
+      }
+
       a {
         text-decoration: none;
       }
@@ -312,29 +321,24 @@
           <h2 id="berufserfahrung">Berufserfahrung</h2>
           <article class="entry">
             <div class="entry-head">
-              <h3>Praktikum – Konstruktion Motoren</h3>
-              <span class="date">08/2011</span>
+              <h3>E/E Testmanager für Software Absicherung </h3>
+              <span class="date">05/2019 - 03-2027</span>
+			  <h3> von Antriebs Komponenten am HIL <h3>
             </div>
-            <div class="place">MAN Nutzfahrzeuge Österreich AG · Steyr</div>
-            <p>Mitarbeit in der Abteilung „Konstruktion Motoren“.</p>
+            <div class="place">BMW Group · Steyr</div>
+			<p><span class="detail-label">Kernaufgaben &amp; Verantwortung:</span> Organisatorische und technische Betreuung von externen Dienstleistern; Weiterentwicklung der Testautomatisierung inklusive Tools; Spezifikation, Aufbau und Betrieb von HIL, DUT und Messtechnik</p>
+			<p><span class="detail-label">Tools &amp; Technologien:</span> Projektverwaltung in Jira und Confluence; Testautomatisierungstools von tracetronic; Messtechnik Tools von ETAS und Vector; Versionsverwaltungssystem Git</p>
+			
           </article>
           <article class="entry">
             <div class="entry-head">
-              <h3>Maturaarbeit</h3>
+              <h3>Maturaarbeit "</h3>
               <span class="date">08/2008 – 01/2009</span>
             </div>
             <div class="place">Engineering Center Steyr GmbH &amp; Co KG · St. Valentin</div>
-            <p>Mitarbeit an der Entwicklung eines Software-Testplatzes.</p>
+			<p><span class="detail-label">Kurzbeschreibung: </span>Mitarbeit an der Entwicklung eines Software-Testplatzes.</p>
+			<p><span class="detail-label">Auszeichnung: </span>2. Platz in der Kategorie „IT“ beim Schul-Projektwettbewerb "Innovation &amp; Wirtschaft in Oberösterreich" für die Maturaarbeit.<p>
           </article>
-          <article class="entry">
-            <div class="entry-head">
-              <h3>Praktikum – Instandhaltung</h3>
-              <span class="date">08/2008</span>
-            </div>
-            <div class="place">MAN Nutzfahrzeuge Österreich AG · Steyr</div>
-            <p>Mitarbeit in der Abteilung „Instandhaltung“.</p>
-          </article>
-        </section>
 
         <section aria-labelledby="ausbildung">
           <h2 id="ausbildung">Ausbildung</h2>
@@ -352,7 +356,7 @@
               <span class="date">09/2004 – 06/2009</span>
             </div>
             <div class="place">HTL Steyr</div>
-            <p>Schwerpunkt Mechatronik.</p>
+            <p>Schwerpunkt Mechatronik</p>
           </article>
         </section>
 
@@ -365,14 +369,6 @@
             </div>
             <p>Mitwirkung bei der Militärmusikkapelle Oberösterreich.</p>
           </article>
-        </section>
-
-        <section aria-labelledby="auszeichnung">
-          <h2 id="auszeichnung">Auszeichnung</h2>
-          <p>
-            2. Platz in der Kategorie „IT“ beim Schul-Projektwettbewerb
-            „Innovation &amp; Wirtschaft in Oberösterreich“ für die Maturaarbeit.
-          </p>
         </section>
       </div>
 
